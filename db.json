@@ -1,0 +1,514 @@
+{
+  "leads": [
+    {
+      "id": "1",
+      "name": "Aarav Sharma",
+      "email": "aarav@example.com",
+      "phone": "+91 98100 11111",
+      "status": "NEW",
+      "source": "website",
+      "created_at": "2026-04-20T10:11:00.000Z",
+      "updated_at": "2026-04-20T10:11:00.000Z"
+    },
+    {
+      "id": "2",
+      "name": "Bianca Rossi",
+      "email": "bianca.rossi@example.com",
+      "phone": "+39 333 222 1111",
+      "status": "CONTACTED",
+      "source": "referral",
+      "created_at": "2026-04-19T08:00:00.000Z",
+      "updated_at": "2026-04-22T11:00:00.000Z"
+    },
+    {
+      "id": "3",
+      "name": "Chen Wei",
+      "email": "chen.wei@example.com",
+      "phone": "+86 138 0000 1234",
+      "status": "QUALIFIED",
+      "source": "campaign",
+      "created_at": "2026-04-18T09:30:00.000Z",
+      "updated_at": "2026-04-25T15:30:00.000Z"
+    },
+    {
+      "id": "4",
+      "name": "Diana Patel",
+      "email": "diana.patel@example.com",
+      "phone": "",
+      "status": "CONVERTED",
+      "source": "website",
+      "created_at": "2026-04-10T12:00:00.000Z",
+      "updated_at": "2026-04-28T16:00:00.000Z"
+    },
+    {
+      "id": "5",
+      "name": "Ethan Brown",
+      "email": "ethan.brown@example.com",
+      "phone": "+1 415 555 0142",
+      "status": "LOST",
+      "source": "campaign",
+      "created_at": "2026-04-12T14:30:00.000Z",
+      "updated_at": "2026-04-26T09:15:00.000Z"
+    },
+    {
+      "id": "6",
+      "name": "Farah Hassan",
+      "email": "farah@example.com",
+      "phone": "+971 50 111 2222",
+      "status": "NEW",
+      "source": "referral",
+      "created_at": "2026-04-21T07:00:00.000Z",
+      "updated_at": "2026-04-21T07:00:00.000Z"
+    },
+    {
+      "id": "7",
+      "name": "Gabriel Silva",
+      "email": "gabriel.silva@example.com",
+      "phone": "+55 11 91234 5678",
+      "status": "CONTACTED",
+      "source": "website",
+      "created_at": "2026-04-17T10:00:00.000Z",
+      "updated_at": "2026-04-23T10:00:00.000Z"
+    },
+    {
+      "id": "8",
+      "name": "Hana Kim",
+      "email": "hana.kim@example.com",
+      "phone": "+82 10 1234 5678",
+      "status": "QUALIFIED",
+      "source": "campaign",
+      "created_at": "2026-04-14T11:00:00.000Z",
+      "updated_at": "2026-04-27T11:00:00.000Z"
+    },
+    {
+      "id": "9",
+      "name": "Ivan Petrov",
+      "email": "ivan.petrov@example.com",
+      "phone": "+7 921 555 0100",
+      "status": "CONVERTED",
+      "source": "referral",
+      "created_at": "2026-04-05T08:30:00.000Z",
+      "updated_at": "2026-04-29T13:00:00.000Z"
+    },
+    {
+      "id": "10",
+      "name": "Jasmine Tan",
+      "email": "jasmine.tan@example.com",
+      "phone": "+65 9123 4567",
+      "status": "LOST",
+      "source": "website",
+      "created_at": "2026-04-08T09:00:00.000Z",
+      "updated_at": "2026-04-25T10:00:00.000Z"
+    },
+    {
+      "id": "11",
+      "name": "Kabir Ahmed",
+      "email": "kabir.ahmed@example.com",
+      "phone": "+880 1711 222333",
+      "status": "NEW",
+      "source": "campaign",
+      "created_at": "2026-04-22T16:00:00.000Z",
+      "updated_at": "2026-04-22T16:00:00.000Z"
+    },
+    {
+      "id": "12",
+      "name": "Lucia Garcia",
+      "email": "lucia.garcia@example.com",
+      "phone": "+34 612 345 678",
+      "status": "CONTACTED",
+      "source": "website",
+      "created_at": "2026-04-19T11:30:00.000Z",
+      "updated_at": "2026-04-24T14:00:00.000Z"
+    },
+    {
+      "id": "13",
+      "name": "Marcus Cole",
+      "email": "marcus.cole@example.com",
+      "phone": "+1 312 555 0188",
+      "status": "QUALIFIED",
+      "source": "referral",
+      "created_at": "2026-04-13T08:30:00.000Z",
+      "updated_at": "2026-04-28T08:00:00.000Z"
+    },
+    {
+      "id": "14",
+      "name": "Nia Williams",
+      "email": "nia.w@example.com",
+      "phone": "",
+      "status": "NEW",
+      "source": "website",
+      "created_at": "2026-04-23T07:45:00.000Z",
+      "updated_at": "2026-04-23T07:45:00.000Z"
+    },
+    {
+      "id": "15",
+      "name": "Omar Khalifa",
+      "email": "omar.k@example.com",
+      "phone": "+20 100 222 3333",
+      "status": "CONTACTED",
+      "source": "campaign",
+      "created_at": "2026-04-15T10:10:00.000Z",
+      "updated_at": "2026-04-22T10:00:00.000Z"
+    },
+    {
+      "id": "16",
+      "name": "Priya Iyer",
+      "email": "priya.iyer@example.com",
+      "phone": "+91 99000 22222",
+      "status": "QUALIFIED",
+      "source": "referral",
+      "created_at": "2026-04-11T12:00:00.000Z",
+      "updated_at": "2026-04-26T17:00:00.000Z"
+    },
+    {
+      "id": "17",
+      "name": "Quentin Moreau",
+      "email": "quentin.m@example.com",
+      "phone": "+33 6 12 34 56 78",
+      "status": "CONVERTED",
+      "source": "website",
+      "created_at": "2026-04-02T13:00:00.000Z",
+      "updated_at": "2026-04-30T09:00:00.000Z"
+    },
+    {
+      "id": "18",
+      "name": "Riya Kapoor",
+      "email": "riya.kapoor@example.com",
+      "phone": "+91 90000 33333",
+      "status": "LOST",
+      "source": "campaign",
+      "created_at": "2026-04-09T15:00:00.000Z",
+      "updated_at": "2026-04-23T18:00:00.000Z"
+    },
+    {
+      "id": "19",
+      "name": "Samir Joshi",
+      "email": "samir.j@example.com",
+      "phone": "+91 98765 43210",
+      "status": "NEW",
+      "source": "referral",
+      "created_at": "2026-04-24T08:30:00.000Z",
+      "updated_at": "2026-04-24T08:30:00.000Z"
+    },
+    {
+      "id": "20",
+      "name": "Tara O'Connor",
+      "email": "tara.o@example.com",
+      "phone": "+353 87 123 4567",
+      "status": "CONTACTED",
+      "source": "website",
+      "created_at": "2026-04-18T16:45:00.000Z",
+      "updated_at": "2026-04-25T12:30:00.000Z"
+    },
+    {
+      "id": "21",
+      "name": "Umar Faruq",
+      "email": "umar.f@example.com",
+      "phone": "+62 812 3456 7890",
+      "status": "QUALIFIED",
+      "source": "campaign",
+      "created_at": "2026-04-12T09:00:00.000Z",
+      "updated_at": "2026-04-29T11:30:00.000Z"
+    },
+    {
+      "id": "22",
+      "name": "Valentina Cruz",
+      "email": "valentina.c@example.com",
+      "phone": "+52 55 1234 5678",
+      "status": "NEW",
+      "source": "website",
+      "created_at": "2026-04-25T11:00:00.000Z",
+      "updated_at": "2026-04-25T11:00:00.000Z"
+    },
+    {
+      "id": "23",
+      "name": "William Adler",
+      "email": "william.adler@example.com",
+      "phone": "+44 7700 900123",
+      "status": "CONTACTED",
+      "source": "referral",
+      "created_at": "2026-04-16T14:00:00.000Z",
+      "updated_at": "2026-04-23T14:00:00.000Z"
+    },
+    {
+      "id": "24",
+      "name": "Xiomara Diaz",
+      "email": "xiomara.d@example.com",
+      "phone": "+57 300 555 1212",
+      "status": "CONVERTED",
+      "source": "campaign",
+      "created_at": "2026-04-04T11:30:00.000Z",
+      "updated_at": "2026-04-29T15:00:00.000Z"
+    },
+    {
+      "id": "25",
+      "name": "Yusuf Demir",
+      "email": "yusuf.demir@example.com",
+      "phone": "+90 532 555 1212",
+      "status": "LOST",
+      "source": "website",
+      "created_at": "2026-04-07T13:30:00.000Z",
+      "updated_at": "2026-04-22T16:30:00.000Z"
+    },
+    {
+      "id": "26",
+      "name": "Zara Malik",
+      "email": "zara.malik@example.com",
+      "phone": "+92 300 1234567",
+      "status": "NEW",
+      "source": "referral",
+      "created_at": "2026-04-26T09:30:00.000Z",
+      "updated_at": "2026-04-26T09:30:00.000Z"
+    },
+    {
+      "id": "27",
+      "name": "Arjun Mehta",
+      "email": "arjun.m@example.com",
+      "phone": "+91 98765 11122",
+      "status": "CONTACTED",
+      "source": "campaign",
+      "created_at": "2026-04-19T13:00:00.000Z",
+      "updated_at": "2026-04-25T08:30:00.000Z"
+    },
+    {
+      "id": "28",
+      "name": "Beatrice Lin",
+      "email": "beatrice.lin@example.com",
+      "phone": "+886 912 345 678",
+      "status": "QUALIFIED",
+      "source": "website",
+      "created_at": "2026-04-13T15:30:00.000Z",
+      "updated_at": "2026-04-30T10:00:00.000Z"
+    },
+    {
+      "id": "29",
+      "name": "Carlos Mendez",
+      "email": "carlos.mendez@example.com",
+      "phone": "+34 611 222 333",
+      "status": "CONVERTED",
+      "source": "referral",
+      "created_at": "2026-04-03T10:30:00.000Z",
+      "updated_at": "2026-04-28T12:00:00.000Z"
+    },
+    {
+      "id": "30",
+      "name": "Daniela Costa",
+      "email": "daniela.c@example.com",
+      "phone": "+351 912 345 678",
+      "status": "LOST",
+      "source": "campaign",
+      "created_at": "2026-04-06T16:00:00.000Z",
+      "updated_at": "2026-04-21T09:00:00.000Z"
+    },
+    {
+      "id": "31",
+      "name": "Elif Yilmaz",
+      "email": "elif.y@example.com",
+      "phone": "+90 533 444 5566",
+      "status": "NEW",
+      "source": "website",
+      "created_at": "2026-04-27T07:30:00.000Z",
+      "updated_at": "2026-04-27T07:30:00.000Z"
+    },
+    {
+      "id": "32",
+      "name": "Felix Hartmann",
+      "email": "felix.h@example.com",
+      "phone": "+49 151 23456789",
+      "status": "CONTACTED",
+      "source": "referral",
+      "created_at": "2026-04-20T13:30:00.000Z",
+      "updated_at": "2026-04-26T10:00:00.000Z"
+    },
+    {
+      "id": "33",
+      "name": "Greta Novak",
+      "email": "greta.novak@example.com",
+      "phone": "+386 41 555 666",
+      "status": "QUALIFIED",
+      "source": "campaign",
+      "created_at": "2026-04-14T08:00:00.000Z",
+      "updated_at": "2026-04-30T15:30:00.000Z"
+    },
+    {
+      "id": "34",
+      "name": "Hassan Ali",
+      "email": "hassan.ali@example.com",
+      "phone": "+966 50 123 4567",
+      "status": "NEW",
+      "source": "website",
+      "created_at": "2026-04-28T09:00:00.000Z",
+      "updated_at": "2026-04-28T09:00:00.000Z"
+    },
+    {
+      "id": "35",
+      "name": "Ines Lopez",
+      "email": "ines.lopez@example.com",
+      "phone": "+34 622 333 444",
+      "status": "CONTACTED",
+      "source": "campaign",
+      "created_at": "2026-04-17T11:30:00.000Z",
+      "updated_at": "2026-04-24T16:00:00.000Z"
+    },
+    {
+      "id": "36",
+      "name": "Jiro Tanaka",
+      "email": "jiro.tanaka@example.com",
+      "phone": "+81 90 1234 5678",
+      "status": "QUALIFIED",
+      "source": "referral",
+      "created_at": "2026-04-12T13:30:00.000Z",
+      "updated_at": "2026-04-29T17:00:00.000Z"
+    },
+    {
+      "id": "37",
+      "name": "Klara Becker",
+      "email": "klara.becker@example.com",
+      "phone": "+49 152 99887766",
+      "status": "CONVERTED",
+      "source": "website",
+      "created_at": "2026-04-01T09:00:00.000Z",
+      "updated_at": "2026-05-01T10:00:00.000Z"
+    },
+    {
+      "id": "38",
+      "name": "Luca Bianchi",
+      "email": "luca.bianchi@example.com",
+      "phone": "+39 347 111 2222",
+      "status": "LOST",
+      "source": "campaign",
+      "created_at": "2026-04-09T08:30:00.000Z",
+      "updated_at": "2026-04-22T13:00:00.000Z"
+    },
+    {
+      "id": "39",
+      "name": "Maya Patel",
+      "email": "maya.patel@example.com",
+      "phone": "+91 98989 11223",
+      "status": "NEW",
+      "source": "referral",
+      "created_at": "2026-04-29T10:30:00.000Z",
+      "updated_at": "2026-04-29T10:30:00.000Z"
+    },
+    {
+      "id": "40",
+      "name": "Noah Becker",
+      "email": "noah.b@example.com",
+      "phone": "+49 160 12345678",
+      "status": "CONTACTED",
+      "source": "website",
+      "created_at": "2026-04-21T15:00:00.000Z",
+      "updated_at": "2026-04-27T13:30:00.000Z"
+    },
+    {
+      "id": "41",
+      "name": "Olivia Schmidt",
+      "email": "olivia.schmidt@example.com",
+      "phone": "+49 170 22334455",
+      "status": "QUALIFIED",
+      "source": "campaign",
+      "created_at": "2026-04-15T13:00:00.000Z",
+      "updated_at": "2026-05-01T11:30:00.000Z"
+    },
+    {
+      "id": "42",
+      "name": "Pedro Alvarez",
+      "email": "pedro.alvarez@example.com",
+      "phone": "+54 11 5555 1212",
+      "status": "NEW",
+      "source": "website",
+      "created_at": "2026-04-30T08:00:00.000Z",
+      "updated_at": "2026-04-30T08:00:00.000Z"
+    },
+    {
+      "id": "43",
+      "name": "Qi Zhang",
+      "email": "qi.zhang@example.com",
+      "phone": "+86 139 5555 6666",
+      "status": "CONTACTED",
+      "source": "referral",
+      "created_at": "2026-04-18T13:30:00.000Z",
+      "updated_at": "2026-04-26T15:00:00.000Z"
+    },
+    {
+      "id": "44",
+      "name": "Reema Saini",
+      "email": "reema.saini@example.com",
+      "phone": "+91 99001 22334",
+      "status": "QUALIFIED",
+      "source": "campaign",
+      "created_at": "2026-04-13T10:00:00.000Z",
+      "updated_at": "2026-04-30T16:30:00.000Z"
+    },
+    {
+      "id": "45",
+      "name": "Stefan Novotny",
+      "email": "stefan.n@example.com",
+      "phone": "+420 777 123 456",
+      "status": "CONVERTED",
+      "source": "website",
+      "created_at": "2026-04-02T09:30:00.000Z",
+      "updated_at": "2026-04-29T18:00:00.000Z"
+    },
+    {
+      "id": "46",
+      "name": "Tomas Vargas",
+      "email": "tomas.vargas@example.com",
+      "phone": "+56 9 5555 1234",
+      "status": "LOST",
+      "source": "referral",
+      "created_at": "2026-04-08T11:00:00.000Z",
+      "updated_at": "2026-04-21T17:00:00.000Z"
+    },
+    {
+      "id": "47",
+      "name": "Una Martinsson",
+      "email": "una.m@example.com",
+      "phone": "+46 70 123 45 67",
+      "status": "NEW",
+      "source": "campaign",
+      "created_at": "2026-05-01T07:30:00.000Z",
+      "updated_at": "2026-05-01T07:30:00.000Z"
+    },
+    {
+      "id": "48",
+      "name": "Viktor Sokolov",
+      "email": "viktor.s@example.com",
+      "phone": "+7 905 111 2233",
+      "status": "CONTACTED",
+      "source": "website",
+      "created_at": "2026-04-22T08:30:00.000Z",
+      "updated_at": "2026-04-28T15:00:00.000Z"
+    },
+    {
+      "id": "49",
+      "name": "Wendy Park",
+      "email": "wendy.park@example.com",
+      "phone": "+82 10 9999 8888",
+      "status": "QUALIFIED",
+      "source": "referral",
+      "created_at": "2026-04-16T09:30:00.000Z",
+      "updated_at": "2026-05-02T10:30:00.000Z"
+    },
+    {
+      "id": "50",
+      "name": "Xander Reed",
+      "email": "xander.reed@example.com",
+      "phone": "+1 646 555 0199",
+      "status": "NEW",
+      "source": "campaign",
+      "created_at": "2026-05-02T08:30:00.000Z",
+      "updated_at": "2026-05-02T08:30:00.000Z"
+    },
+    {
+      "name": "Gonagala Teja",
+      "email": "vinaygonagala99@gmail.com",
+      "phone": "+919014555794",
+      "source": "campaign",
+      "status": "NEW",
+      "created_at": "2026-05-04T10:03:43.541Z",
+      "updated_at": "2026-05-04T10:03:43.541Z",
+      "id": "SIRd7Bj"
+    }
+  ]
+}
