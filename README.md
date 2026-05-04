@@ -1,3 +1,4 @@
+
 # Mini Lead CRM
 
 A small, focused single-page app for managing leads through a sales pipeline.
@@ -160,3 +161,4 @@ behaviour. I rejected suggestions that pulled in extra dependencies (Zod,
 Radix, a toast library) because the surface area didn't justify them, and I
 trimmed generated comments down to the ones that explain a non-obvious
 decision. I'm comfortable explaining every line.
+
